@@ -114,7 +114,7 @@ async function main(): Promise<void> {
 		await view.setViewportSize({ width: 1280, height: 1600 });
 
 		const print = async (route: string, target: string, footer: string): Promise<void> => {
-			// `resolvedUrls` already carries the build's base (`/` here, `/temco-learn/` if VITE_BASE said so), and `route`
+			// `resolvedUrls` already carries the build's base (`/` here, `/T3000_Help/` if VITE_BASE said so), and `route`
 			// starts with a slash, so they are joined rather than concatenated.
 			await view.goto(new URL(route.replace(/^\//u, ''), base).toString(), { waitUntil: 'networkidle' });
 			// A browser does not fetch an image until it comes near the viewport, and a guide is far longer than any

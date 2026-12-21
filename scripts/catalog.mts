@@ -233,7 +233,7 @@ async function markdownFiles(folder: string, under = ''): Promise<string[]> {
 	return found;
 }
 
-/** The prefix the build was made for: `/` locally, `/temco-learn/` on the project site. */
+/** The prefix the build was made for: `/` locally, `/T3000_Help/` on the project site. */
 function assetBase(): string {
 	const base = process.env['VITE_BASE'] ?? '/';
 	return base.endsWith('/') ? base : `${base}/`;

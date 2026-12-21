@@ -7,7 +7,7 @@ import react from '@vitejs/plugin-react';
 // so the prefix has to be baked in at build time. It differs per host, which is why it is an environment variable:
 //
 //   npm run build                              → `/`             the dev server and `vite preview`
-//   VITE_BASE=/temco-learn/ npm run build      → GitHub Pages    the project site
+//   VITE_BASE=/T3000_Help/ npm run build       → GitHub Pages    the project site
 //   VITE_BASE=/learn/ npm run build            → `/learn/`       wherever the Temco platform mounts the build
 //
 // A trailing slash is required: `import.meta.env.BASE_URL` is composed from this value.

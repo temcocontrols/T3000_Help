@@ -36,11 +36,11 @@ exactly as a user would.
 | **Full Sim (F7)** | Runs the full simulator, when it is enabled in settings. |
 | **Edit mode (Shift+F5)** | Stops running and returns to design mode. |
 
-![Running the project in the editor](../../media/19-preview-run.png)
+![Running the project in the editor](images/19-preview-run.png)
 
 *Figure 5.1 — Previewing the design with Run mode.*
 
-![The full simulator](../../media/20-simulator.png)
+![The full simulator](images/20-simulator.png)
 
 *Figure 5.2 — The full simulator (F7), when enabled.*
 
@@ -58,7 +58,7 @@ project, so the next deploy already knows the target.
    (or open the project detail page and bind from there).
 2. Choose the device.
 
-![The Bind device dialog](../../media/21-bind-device.png)
+![The Bind device dialog](images/21-bind-device.png)
 
 *Figure 5.3 — Choosing the controller for the project.*
 
@@ -87,13 +87,20 @@ The project status changes from **Unbound** to **Bound**.
 
 Either entry point runs the **same** deploy pipeline.
 
-![The Deploy drawer](../../media/22-deploy-drawer.png)
+![The Deploy drawer](images/22-deploy-drawer.png)
 
 *Figure 5.4 — Deploying: the step list and progress.*
 
 ---
 
 ### 4. What a deploy actually does
+
+> **What a failed deploy leaves behind.** A deploy writes images first, then screens, one file
+> at a time. If it stops part-way, the files already written stay written and the rest keep their
+> earlier content, so the device can end up showing a mixture of old and new screens. Nothing on
+> the device records that this happened. The all-or-nothing deploy is specified in
+> [../screen-deploy-lifecycle-design.md](../screen-deploy-lifecycle-design.md) and is not
+> implemented yet.
 
 The deploy is **incremental**: after the first time, only what changed is sent to the device.
 
@@ -118,7 +125,7 @@ reports that everything is already up to date.
 > deploy retries the remaining changes.
 
 The format the screens are converted into is documented in
-Design Studio (Tstat11) API → Screen JSON Format.
+[Design Studio (Tstat11) API → Screen JSON Format](../../bacnet-api/screen-json.md).
 
 ---
 
@@ -128,7 +135,7 @@ The drawer shows each step with a status (running, done, skipped, or error) and,
 expand it, a per-step detail line. After a deploy completes, the project's **deploy history**
 keeps the log — device, time, screens and images sent, and any error.
 
-![A finished deploy with its log](../../media/23-deploy-log.png)
+![A finished deploy with its log](images/23-deploy-log.png)
 
 *Figure 5.5 — Deploy history on the project detail page.*
 
@@ -138,7 +145,7 @@ keeps the log — device, time, screens and images sent, and any error.
 
 **More (details & manage)** on a project card opens the detail page:
 
-![The project detail page](../../media/24-project-detail.png)
+![The project detail page](images/24-project-detail.png)
 
 *Figure 5.6 — Project detail: preview, statistics and management.*
 

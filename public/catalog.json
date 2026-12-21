@@ -1,5 +1,5 @@
 {
-	"generated": "2026-11-20T16:26:02.414Z",
+	"generated": "2026-12-21T10:04:12.050Z",
 	"sections": [
 		{
 			"id": "documentation",
@@ -1130,7 +1130,7 @@
 				}
 			],
 			"order": 10,
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -1524,7 +1524,7 @@
 				}
 			],
 			"order": 20,
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -2174,7 +2174,7 @@
 				}
 			],
 			"order": 30,
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -2328,7 +2328,7 @@
 				}
 			],
 			"order": 40,
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -2474,7 +2474,7 @@
 				}
 			],
 			"order": 50,
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -2580,7 +2580,7 @@
 				}
 			],
 			"order": 60,
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -2797,7 +2797,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3230,7 +3230,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3319,7 +3319,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3448,7 +3448,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3577,7 +3577,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3690,7 +3690,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3851,7 +3851,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3972,7 +3972,7 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -3984,14 +3984,14 @@
 			"versions": [
 				{
 					"version": "1.0",
-					"builtAt": "2026-11-20T16:22:52.021Z",
+					"builtAt": "2026-11-21T03:46:03.625Z",
 					"pages": [
 						{
 							"href": "index",
 							"title": "Tstat11",
 							"kind": "md",
 							"source": "content/tstat11/1.0/00-index.md",
-							"updated": "2026-11-20T16:22:52.021Z",
+							"updated": "2026-11-21T03:46:03.625Z",
 							"minutes": 1
 						},
 						{
@@ -3999,7 +3999,7 @@
 							"title": "The Tstat11",
 							"kind": "md",
 							"source": "content/tstat11/1.0/00-hub.md",
-							"updated": "2026-11-20T16:22:51.951Z",
+							"updated": "2026-11-21T03:46:03.557Z",
 							"minutes": 4
 						},
 						{
@@ -4007,7 +4007,7 @@
 							"title": "The Tstat11 IO envelope",
 							"kind": "md",
 							"source": "content/tstat11/1.0/hardware/model-matrix.md",
-							"updated": "2026-11-20T16:22:51.953Z",
+							"updated": "2026-11-21T03:46:03.558Z",
 							"minutes": 1
 						},
 						{
@@ -4015,7 +4015,7 @@
 							"title": "How flash is divided",
 							"kind": "md",
 							"source": "content/tstat11/1.0/hardware/flash-layout.md",
-							"updated": "2026-11-20T16:22:51.953Z",
+							"updated": "2026-11-21T03:46:03.559Z",
 							"minutes": 3
 						},
 						{
@@ -4023,7 +4023,7 @@
 							"title": "The screens that ship on the device",
 							"kind": "md",
 							"source": "content/tstat11/1.0/display/shipped-screens.md",
-							"updated": "2026-11-20T16:22:51.954Z",
+							"updated": "2026-11-21T03:46:03.560Z",
 							"minutes": 1
 						},
 						{
@@ -4031,7 +4031,7 @@
 							"title": "Design Studio: overview",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/manual/01-overview.md",
-							"updated": "2026-11-20T16:22:51.956Z",
+							"updated": "2026-11-21T03:46:03.562Z",
 							"minutes": 6
 						},
 						{
@@ -4039,7 +4039,7 @@
 							"title": "Design Studio: creating a project",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/manual/02-creating-projects.md",
-							"updated": "2026-11-20T16:22:51.958Z",
+							"updated": "2026-11-21T03:46:03.563Z",
 							"minutes": 6
 						},
 						{
@@ -4047,7 +4047,7 @@
 							"title": "Design Studio: designing screens",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/manual/03-editing-screens.md",
-							"updated": "2026-11-20T16:22:51.960Z",
+							"updated": "2026-11-21T03:46:03.564Z",
 							"minutes": 6
 						},
 						{
@@ -4055,7 +4055,7 @@
 							"title": "Design Studio: adding logic with EEZ Flow",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/manual/04-eez-flow.md",
-							"updated": "2026-11-20T16:22:51.963Z",
+							"updated": "2026-11-21T03:46:03.566Z",
 							"minutes": 5
 						},
 						{
@@ -4063,7 +4063,7 @@
 							"title": "Design Studio: preview, bind and deploy",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/manual/05-preview-and-deploy.md",
-							"updated": "2026-11-20T16:22:51.964Z",
+							"updated": "2026-11-21T03:46:03.569Z",
 							"minutes": 5
 						},
 						{
@@ -4071,7 +4071,7 @@
 							"title": "Design Studio: reference and FAQ",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/manual/06-reference-and-faq.md",
-							"updated": "2026-11-20T16:22:51.966Z",
+							"updated": "2026-11-21T03:46:03.570Z",
 							"minutes": 6
 						},
 						{
@@ -4079,7 +4079,7 @@
 							"title": "Design Studio: how it is built",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/README.md",
-							"updated": "2026-11-20T16:22:51.967Z",
+							"updated": "2026-11-21T03:46:03.571Z",
 							"minutes": 3
 						},
 						{
@@ -4087,7 +4087,7 @@
 							"title": "The static-resource asset pipeline",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/static-resource-copy-build.md",
-							"updated": "2026-11-20T16:22:51.968Z",
+							"updated": "2026-11-21T03:46:03.572Z",
 							"minutes": 5
 						},
 						{
@@ -4095,15 +4095,55 @@
 							"title": "The LVGL WASM browser build",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/wasm-browser-build-migration.md",
-							"updated": "2026-11-20T16:22:51.970Z",
+							"updated": "2026-11-21T03:46:03.574Z",
 							"minutes": 5
+						},
+						{
+							"href": "t3-eez-studio/firmware-developer-onboarding",
+							"title": "Firmware onboarding — T3-programmable-controller-on-ESP32",
+							"kind": "md",
+							"source": "content/tstat11/1.0/t3-eez-studio/firmware-developer-onboarding.md",
+							"updated": "2026-11-21T03:46:03.575Z",
+							"minutes": 10
+						},
+						{
+							"href": "t3-eez-studio/phase2-device-renderer-design",
+							"title": "Device renderer — specification",
+							"kind": "md",
+							"source": "content/tstat11/1.0/t3-eez-studio/phase2-device-renderer-design.md",
+							"updated": "2026-11-21T03:46:03.577Z",
+							"minutes": 17
+						},
+						{
+							"href": "t3-eez-studio/phase2-firmware-implementation-guide",
+							"title": "Device renderer — implementation guide",
+							"kind": "md",
+							"source": "content/tstat11/1.0/t3-eez-studio/phase2-firmware-implementation-guide.md",
+							"updated": "2026-11-21T03:46:03.578Z",
+							"minutes": 37
+						},
+						{
+							"href": "t3-eez-studio/phase2-host-implementation-guide",
+							"title": "Host implementation — reference",
+							"kind": "md",
+							"source": "content/tstat11/1.0/t3-eez-studio/phase2-host-implementation-guide.md",
+							"updated": "2026-11-21T03:46:03.580Z",
+							"minutes": 19
+						},
+						{
+							"href": "t3-eez-studio/screen-deploy-lifecycle-design",
+							"title": "Screen deploy lifecycle",
+							"kind": "md",
+							"source": "content/tstat11/1.0/t3-eez-studio/screen-deploy-lifecycle-design.md",
+							"updated": "2026-11-21T03:46:03.582Z",
+							"minutes": 30
 						},
 						{
 							"href": "bacnet-api/readme",
 							"title": "Design Studio API: overview",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bacnet-api/README.md",
-							"updated": "2026-11-20T16:22:51.971Z",
+							"updated": "2026-11-21T03:46:03.584Z",
 							"minutes": 4
 						},
 						{
@@ -4111,15 +4151,15 @@
 							"title": "Screen JSON: the format",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bacnet-api/screen-json.md",
-							"updated": "2026-11-20T16:22:51.973Z",
-							"minutes": 6
+							"updated": "2026-11-21T03:46:03.586Z",
+							"minutes": 9
 						},
 						{
 							"href": "bacnet-api/commands",
 							"title": "Design Studio API: endpoints",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bacnet-api/commands.md",
-							"updated": "2026-11-20T16:22:51.975Z",
+							"updated": "2026-11-21T03:46:03.587Z",
 							"minutes": 5
 						},
 						{
@@ -4127,7 +4167,7 @@
 							"title": "The device display API",
 							"kind": "md",
 							"source": "content/tstat11/1.0/display-api/overview.md",
-							"updated": "2026-11-20T16:22:51.977Z",
+							"updated": "2026-11-21T03:46:03.588Z",
 							"minutes": 3
 						},
 						{
@@ -4135,7 +4175,7 @@
 							"title": "Display API: endpoints",
 							"kind": "md",
 							"source": "content/tstat11/1.0/display-api/endpoints.md",
-							"updated": "2026-11-20T16:22:51.979Z",
+							"updated": "2026-11-21T03:46:03.589Z",
 							"minutes": 4
 						},
 						{
@@ -4143,7 +4183,7 @@
 							"title": "Display API: payloads and patching",
 							"kind": "md",
 							"source": "content/tstat11/1.0/display-api/payloads.md",
-							"updated": "2026-11-20T16:22:51.980Z",
+							"updated": "2026-11-21T03:46:03.590Z",
 							"minutes": 6
 						},
 						{
@@ -4151,7 +4191,7 @@
 							"title": "Display API: examples",
 							"kind": "md",
 							"source": "content/tstat11/1.0/display-api/examples.md",
-							"updated": "2026-11-20T16:22:51.982Z",
+							"updated": "2026-11-21T03:46:03.591Z",
 							"minutes": 4
 						},
 						{
@@ -4159,31 +4199,31 @@
 							"title": "Importing screens from a device",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/import-from-device-design.md",
-							"updated": "2026-11-20T16:22:51.983Z",
-							"minutes": 10
+							"updated": "2026-11-21T03:46:03.592Z",
+							"minutes": 3
 						},
 						{
 							"href": "t3-eez-studio/device-interface-deployment-via-bacnet-design",
 							"title": "Deploying to a device",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/device-interface-deployment-via-bacnet-design.md",
-							"updated": "2026-11-20T16:22:51.985Z",
-							"minutes": 24
+							"updated": "2026-11-21T03:46:03.593Z",
+							"minutes": 7
 						},
 						{
 							"href": "t3-eez-studio/lvgl-eez-project-json-format",
 							"title": "The .EEZ-Project JSON format",
 							"kind": "md",
 							"source": "content/tstat11/1.0/t3-eez-studio/lvgl-eez-project-json-format.md",
-							"updated": "2026-11-20T16:22:51.987Z",
-							"minutes": 39
+							"updated": "2026-11-21T03:46:03.595Z",
+							"minutes": 40
 						},
 						{
 							"href": "firmware/00-firmware-overview",
 							"title": "The firmware map",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/00-firmware-overview.md",
-							"updated": "2026-11-20T16:22:51.988Z",
+							"updated": "2026-11-21T03:46:03.596Z",
 							"minutes": 3
 						},
 						{
@@ -4191,7 +4231,7 @@
 							"title": "Which files to deploy",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/deploy-scenarios.md",
-							"updated": "2026-11-20T16:22:51.989Z",
+							"updated": "2026-11-21T03:46:03.598Z",
 							"minutes": 6
 						},
 						{
@@ -4199,7 +4239,7 @@
 							"title": "Beginner guide: update a Tstat11",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/01-user-update-guide.md",
-							"updated": "2026-11-20T16:22:51.990Z",
+							"updated": "2026-11-21T03:46:03.600Z",
 							"minutes": 5
 						},
 						{
@@ -4207,7 +4247,7 @@
 							"title": "Developer guide: build and validate firmware",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/02-developer-build-guide.md",
-							"updated": "2026-11-20T16:22:51.994Z",
+							"updated": "2026-11-21T03:46:03.602Z",
 							"minutes": 13
 						},
 						{
@@ -4215,7 +4255,7 @@
 							"title": "Full reflash with the Flash Download Tool",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/03-full-reflash.md",
-							"updated": "2026-11-20T16:22:51.995Z",
+							"updated": "2026-11-21T03:46:03.603Z",
 							"minutes": 9
 						},
 						{
@@ -4223,7 +4263,7 @@
 							"title": "When the update will not start",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/04-troubleshooting.md",
-							"updated": "2026-11-20T16:22:51.996Z",
+							"updated": "2026-11-21T03:46:03.604Z",
 							"minutes": 13
 						},
 						{
@@ -4231,7 +4271,7 @@
 							"title": "What the firmware runs",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/what-the-firmware-runs.md",
-							"updated": "2026-11-20T16:22:51.997Z",
+							"updated": "2026-11-21T03:46:03.605Z",
 							"minutes": 2
 						},
 						{
@@ -4239,7 +4279,7 @@
 							"title": "MQTT publishing",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/mqtt-guide.md",
-							"updated": "2026-11-20T16:22:51.998Z",
+							"updated": "2026-11-21T03:46:03.606Z",
 							"minutes": 7
 						},
 						{
@@ -4247,7 +4287,7 @@
 							"title": "How the MQTT task works",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/mqtt-implementation.md",
-							"updated": "2026-11-20T16:22:52.000Z",
+							"updated": "2026-11-21T03:46:03.608Z",
 							"minutes": 6
 						},
 						{
@@ -4255,7 +4295,7 @@
 							"title": "Building the firmware",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/building.md",
-							"updated": "2026-11-20T16:22:52.001Z",
+							"updated": "2026-11-21T03:46:03.609Z",
 							"minutes": 2
 						},
 						{
@@ -4263,7 +4303,7 @@
 							"title": "Loading firmware onto a device",
 							"kind": "md",
 							"source": "content/tstat11/1.0/firmware/flashing.md",
-							"updated": "2026-11-20T16:22:52.002Z",
+							"updated": "2026-11-21T03:46:03.610Z",
 							"minutes": 3
 						},
 						{
@@ -4271,7 +4311,7 @@
 							"title": "How a firmware update runs",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/update-flow.md",
-							"updated": "2026-11-20T16:22:52.004Z",
+							"updated": "2026-11-21T03:46:03.611Z",
 							"minutes": 5
 						},
 						{
@@ -4279,7 +4319,7 @@
 							"title": "The update registers",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/update-registers.md",
-							"updated": "2026-11-20T16:22:52.005Z",
+							"updated": "2026-11-21T03:46:03.612Z",
 							"minutes": 3
 						},
 						{
@@ -4287,7 +4327,7 @@
 							"title": "Resuming an interrupted update",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/resuming-an-update.md",
-							"updated": "2026-11-20T16:22:52.006Z",
+							"updated": "2026-11-21T03:46:03.613Z",
 							"minutes": 3
 						},
 						{
@@ -4295,7 +4335,7 @@
 							"title": "Inside the bootloader",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/inside-the-bootloader.md",
-							"updated": "2026-11-20T16:22:52.008Z",
+							"updated": "2026-11-21T03:46:03.614Z",
 							"minutes": 3
 						},
 						{
@@ -4303,7 +4343,7 @@
 							"title": "Trying the update commands",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/trying-the-commands.md",
-							"updated": "2026-11-20T16:22:52.011Z",
+							"updated": "2026-11-21T03:46:03.616Z",
 							"minutes": 2
 						},
 						{
@@ -4311,7 +4351,7 @@
 							"title": "Signing firmware",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/signing-firmware.md",
-							"updated": "2026-11-20T16:22:52.013Z",
+							"updated": "2026-11-21T03:46:03.617Z",
 							"minutes": 1
 						},
 						{
@@ -4319,7 +4359,7 @@
 							"title": "Skipping signature validation",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/skip-signature-validation.md",
-							"updated": "2026-11-20T16:22:52.014Z",
+							"updated": "2026-11-21T03:46:03.618Z",
 							"minutes": 1
 						},
 						{
@@ -4327,7 +4367,7 @@
 							"title": "BACnet change of value",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/bacnet-cov.md",
-							"updated": "2026-11-20T16:22:52.015Z",
+							"updated": "2026-11-21T03:46:03.619Z",
 							"minutes": 4
 						},
 						{
@@ -4335,7 +4375,7 @@
 							"title": "The BACnet protocol stack",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/bacnet-stack.md",
-							"updated": "2026-11-20T16:22:52.016Z",
+							"updated": "2026-11-21T03:46:03.620Z",
 							"minutes": 2
 						},
 						{
@@ -4343,7 +4383,7 @@
 							"title": "Wi-Fi station mode",
 							"kind": "md",
 							"source": "content/tstat11/1.0/bootloader/wifi-station-mode.md",
-							"updated": "2026-11-20T16:22:52.017Z",
+							"updated": "2026-11-21T03:46:03.622Z",
 							"minutes": 4
 						},
 						{
@@ -4351,7 +4391,7 @@
 							"title": "Testing the firmware without hardware",
 							"kind": "md",
 							"source": "content/tstat11/1.0/testing/host-unit-tests.md",
-							"updated": "2026-11-20T16:22:52.018Z",
+							"updated": "2026-11-21T03:46:03.623Z",
 							"minutes": 3
 						},
 						{
@@ -4359,13 +4399,13 @@
 							"title": "The 729 verified APIs",
 							"kind": "md",
 							"source": "content/tstat11/1.0/testing/verified-apis.md",
-							"updated": "2026-11-20T16:22:52.020Z",
+							"updated": "2026-11-21T03:46:03.624Z",
 							"minutes": 11
 						}
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		},
 		{
@@ -4694,11 +4734,11 @@
 					]
 				}
 			],
-			"repository": "https://github.com/temcocontrols/temco-learn",
+			"repository": "https://github.com/temcocontrols/T3000_Help",
 			"editBranch": "main"
 		}
 	],
-	"repository": "https://github.com/temcocontrols/temco-learn",
+	"repository": "https://github.com/temcocontrols/T3000_Help",
 	"editBranch": "main",
-	"siteUrl": "https://temcocontrols.github.io/temco-learn/"
+	"siteUrl": "https://temcocontrols.github.io/T3000_Help/"
 }

@@ -48,7 +48,7 @@ editor:
 - **Components Palette** — the building blocks you drag onto the flow canvas.
 - **Breakpoints** — for debugging flows.
 
-![The Flow editor](../../media/16-flow-editor.png)
+![The Flow editor](images/16-flow-editor.png)
 
 *Figure 4.1 — A small flow: an event starts it, components run in order.*
 
@@ -61,7 +61,7 @@ follows the connections from a starting point (an event) to the end.
 
 Drag components from the palette and wire them together.
 
-![The Flow components palette](../../media/17-flow-palette.png)
+![The Flow components palette](images/17-flow-palette.png)
 
 *Figure 4.2 — The components palette.*
 
@@ -92,7 +92,7 @@ The usual pattern is *widget event → action*.
      by itself.
 4. Choose **flow** as the handler type, and create or select the flow it should run.
 
-![A widget event bound to a flow](../../media/18-flow-widget-event.png)
+![A widget event bound to a flow](images/18-flow-widget-event.png)
 
 *Figure 4.3 — A widget event handler pointing at a flow.*
 
@@ -100,7 +100,7 @@ The usual pattern is *widget event → action*.
 > `events`, with one or more `actions`. A button that toggles a panel's visibility exports as
 > two `flag_modify` actions on `CLICKED`; the start-up screen exports a `screen_change` on
 > `SCREEN_LOADED`. See the worked examples and **Events and actions** in
-> Screen JSON — Format Reference.
+> [Screen JSON — Format Reference](../../bacnet-api/screen-json.md).
 
 ---
 

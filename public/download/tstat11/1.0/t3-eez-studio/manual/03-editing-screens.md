@@ -24,7 +24,7 @@ widgets, and managing styles, fonts and images.
 
 ## 1. The editor at a glance
 
-![The project editor](../../media/12-editor-overview.png)
+![The project editor](images/12-editor-overview.png)
 
 *Figure 3.1 — The LVGL project editor.*
 
@@ -76,7 +76,7 @@ page is set as the start page.
 
 Open the **Components Palette** on the right, then drag a widget onto the canvas.
 
-![The components palette](../../media/13-editor-widgets-palette.png)
+![The components palette](images/13-editor-widgets-palette.png)
 
 *Figure 3.2 — The Components Palette.*
 
@@ -109,14 +109,14 @@ Common actions:
 
 > **What the device stores.** Every widget you place becomes an object in the screen's JSON —
 > `sub_type`, position, `style` and `events`. See
-> Design Studio (Tstat11) API → Screen JSON Format.
+> [Design Studio (Tstat11) API → Screen JSON Format](../../bacnet-api/screen-json.md).
 
 #### Properties
 
 With a widget selected, use the **Properties** tab to set its position, size, text, style and
 behaviour.
 
-![The Properties panel](../../media/14-editor-properties.png)
+![The Properties panel](images/14-editor-properties.png)
 
 *Figure 3.3 — Properties for the selected widget.*
 
@@ -143,7 +143,7 @@ Fields you will use most:
 - **Colours** — define named colours once and reuse them, instead of typing hex values
   everywhere.
 
-![Styles, fonts and bitmaps tabs](../../media/15-editor-styles-fonts.png)
+![Styles, fonts and bitmaps tabs](images/15-editor-styles-fonts.png)
 
 *Figure 3.4 — The Styles / Fonts / Bitmaps tabs.*
 
@@ -211,7 +211,7 @@ before deploying to catch missing fonts, images or bindings.
 - Try it out and send it to the controller —
   [05 — Preview, Bind & Deploy](05-preview-and-deploy.md).
 - See exactly what a screen becomes on the device —
-  Design Studio (Tstat11) API → Screen JSON Format.
+  [Design Studio (Tstat11) API → Screen JSON Format](../../bacnet-api/screen-json.md).
 
 ---
 

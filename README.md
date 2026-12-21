@@ -71,9 +71,9 @@ search:
 
 ```json
 {
-	"repository": "https://github.com/temcocontrols/temco-learn",
+	"repository": "https://github.com/temcocontrols/T3000_Help",
 	"editBranch": "main",
-	"siteUrl": "https://temcocontrols.github.io/temco-learn/",
+	"siteUrl": "https://temcocontrols.github.io/T3000_Help/",
 	"hints": ["alarms", "ports", "programming"]
 }
 ```
@@ -171,7 +171,7 @@ Routes are paths, not hashes, so the mount point is fixed at build time:
 
 ```bash
 npm run build                            # VITE_BASE unset   ->  /
-VITE_BASE=/temco-learn/ npm run build    # GitHub Pages      ->  /temco-learn/
+VITE_BASE=/T3000_Help/ npm run build     # GitHub Pages      ->  /T3000_Help/
 VITE_BASE=/learn/ npm run build          # platform mount    ->  /learn/
 ```
 
@@ -210,7 +210,7 @@ Each page offers the files for its version. A download exists only when the file
 | Standalone HTML, and a ZIP of the Markdown | `public/download/` |
 
 Each Release carries the same files beside the site, so one can be had without unpacking the build:
-`temco-learn-v<version>.zip` (the whole site), plus one guide and one help file per version, named after the project they
+`T3000_Help-v<version>.zip` (the whole site), plus one guide and one help file per version, named after the project they
 belong to — `t3000-2026.01.pdf`, `t3000-2026.01.chm`, `temco-platform-1.0.pdf`, `temco-platform-1.0.chm`.
 
 `public/download/manifest.json` lists the help files that exist on disk; the download menu reads it, so it never points at
@@ -241,9 +241,9 @@ Only a tag publishes. `.github/workflows/publish.yml` triggers on `v*` and produ
 npm ci
 npm run check
 # the tag must equal `version` in package.json, or the run stops here
-VITE_BASE=/ npm run build:fast               # -> temco-learn-v<version>.zip, attached to a draft Release
+VITE_BASE=/ npm run build:fast               # -> T3000_Help-v<version>.zip, attached to a draft Release
 npm run guard
-VITE_BASE=/temco-learn/ npm run build:fast   # -> the Pages artifact, deployed
+VITE_BASE=/T3000_Help/ npm run build:fast    # -> the Pages artifact, deployed
 ```
 
 **A push to `main` publishes nothing.** The live site keeps serving the last tag until the next one is cut, so a page fix
@@ -259,7 +259,7 @@ git push origin main --follow-tags
 To publish the current `main` without cutting a tag — Pages only, no Release and no zip — run **Actions → Publish → Run
 workflow**.
 
-Served at `https://temcocontrols.github.io/temco-learn/`.
+Served at `https://temcocontrols.github.io/T3000_Help/`.
 
 Enabling Pages is a **one-time manual step**: Settings → Pages → Build and deployment → Source: "GitHub Actions". The
 workflow cannot do it, because creating the Pages site needs `administration: write`, a permission `GITHUB_TOKEN` cannot

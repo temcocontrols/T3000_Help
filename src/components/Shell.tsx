@@ -43,7 +43,7 @@ const insideWebViewHost = (): boolean => {
 };
 
 /** Where this site is published; a local build links here. */
-const PUBLISHED_SITE = 'https://temcocontrols.github.io/temco-learn/';
+const PUBLISHED_SITE = 'https://temcocontrols.github.io/T3000_Help/';
 
 const onPublishedSite = (): boolean => window.location.hostname.endsWith('github.io');
 

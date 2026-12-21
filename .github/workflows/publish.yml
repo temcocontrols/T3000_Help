@@ -7,7 +7,7 @@
 # A tag publishes two things from one commit, because they need different base paths:
 #
 #   VITE_BASE=/               a zip that can be dropped at the root of any host
-#   VITE_BASE=/temco-learn/   the Pages site, which has to know the mount point its clean addresses hang from
+#   VITE_BASE=/T3000_Help/    the Pages site, which has to know the mount point its clean addresses hang from
 #
 # The tag must equal `version` in package.json, so a release can never be mislabelled.
 #
@@ -69,9 +69,9 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/')
         run: |
           cd dist
-          zip -qr "$RUNNER_TEMP/temco-learn-${GITHUB_REF_NAME}.zip" .
+          zip -qr "$RUNNER_TEMP/T3000_Help-${GITHUB_REF_NAME}.zip" .
           cd ..
-          ls -lh "$RUNNER_TEMP/temco-learn-${GITHUB_REF_NAME}.zip"
+          ls -lh "$RUNNER_TEMP/T3000_Help-${GITHUB_REF_NAME}.zip"
 
       # Ahead of the Pages steps on purpose: the zip is useful even on a repository where Pages is not enabled yet, so a
       # missing Pages site must not cost you the release.
@@ -96,12 +96,12 @@ jobs:
           # whole-guide PDF and one help file per version. The 158 per-page PDFs stay out — each page's Downloads menu
           # already serves them individually.
           files: |
-            ${{ runner.temp }}/temco-learn-${{ github.ref_name }}.zip
+            ${{ runner.temp }}/T3000_Help-${{ github.ref_name }}.zip
             ${{ runner.temp }}/assets/*
           # A missing PDF or help file already fails `npm run guard`; this also makes a glob that silently matches nothing
           # loud instead of quietly shipping a release without them.
           fail_on_unmatched_files: true
-          name: Temco Learn ${{ github.ref_name }}
+          name: T3000 Help ${{ github.ref_name }}
           # A draft: the archive can be opened and inspected before anyone is pointed at it.
           draft: true
           body: |
@@ -118,7 +118,7 @@ jobs:
       - name: Build for GitHub Pages
         run: npm run build:fast
         env:
-          VITE_BASE: /temco-learn/
+          VITE_BASE: /T3000_Help/
 
       # This step fails, and the run with it, until Pages has been enabled once for this repository. It cannot enable it:
       # `POST /repos/{owner}/{repo}/pages` needs `administration: write`, which GITHUB_TOKEN has no way to hold, so

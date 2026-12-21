@@ -1,5 +1,5 @@
 {
-	"generated": "2026-11-20",
+	"generated": "2026-11-21",
 	"pages": [
 		{
 			"href": "00-hub.md",
@@ -65,6 +65,31 @@
 			"href": "t3-eez-studio/wasm-browser-build-migration.md",
 			"title": "The LVGL WASM browser build",
 			"order": 112
+		},
+		{
+			"href": "t3-eez-studio/firmware-developer-onboarding.md",
+			"title": "Firmware onboarding — T3-programmable-controller-on-ESP32",
+			"order": 113
+		},
+		{
+			"href": "t3-eez-studio/phase2-device-renderer-design.md",
+			"title": "Device renderer — specification",
+			"order": 114
+		},
+		{
+			"href": "t3-eez-studio/phase2-firmware-implementation-guide.md",
+			"title": "Device renderer — implementation guide",
+			"order": 115
+		},
+		{
+			"href": "t3-eez-studio/phase2-host-implementation-guide.md",
+			"title": "Host implementation — reference",
+			"order": 116
+		},
+		{
+			"href": "t3-eez-studio/screen-deploy-lifecycle-design.md",
+			"title": "Screen deploy lifecycle",
+			"order": 117
 		},
 		{
 			"href": "bacnet-api/README.md",

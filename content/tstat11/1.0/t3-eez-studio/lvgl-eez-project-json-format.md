@@ -3,7 +3,9 @@ title: "The .EEZ-Project JSON format"
 order: 210
 ---
 
-## .EEZ-Project JSON Format — Design Document
+## `.eez-project` — source format reference
+
+**Applies to:** the editor-side project file. The exporter reads it; the device never sees it. The device document is [../bacnet-api/screen-json.md](../bacnet-api/screen-json.md).
 
 ## Overview
 
@@ -13,7 +15,7 @@ The `.eez-project` file is a JSON document that describes a complete LVGL UI pro
 - The browser-based simulator (renders the UI in a web canvas using LVGL WASM)
 - The Rust backend (provides font extraction & file management)
 - The embedded firmware — stores and serves the screens over its REST API, and renders the UI
-  with LVGL. See device-firmware-lvgl-architecture.md.
+  with LVGL. See [device-firmware-lvgl-architecture.md](device-firmware-lvgl-architecture.md).
 
 ### Two Output Formats
 
@@ -922,6 +924,14 @@ Images are stored as **data URIs** with PNG base64 encoding:
 
 ## 11. Embedded Runtime Algorithm (Pseudocode)
 
+> **Scope note.** The pseudocode below is written against the **editor** format
+> (`LVGLLabelWidget`, `text`, `left`/`top`, `eventHandlers`) and is illustrative only. The device
+> never receives that format — it receives the flattened device JSON (`type: "Widget"`,
+> `sub_type`, `obj_text`, `x_pos`/`y_pos`, `events`). For the renderer that actually has to run on
+> the panel, with the real field set, the `align`+offset semantics, the style vocabulary and the
+> threading model, see
+> [phase2-device-renderer-design.md](phase2-device-renderer-design.md).
+
 ```c
 // ====== INITIALIZATION ======
 void eez_runtime_init(const char *json_string) {
@@ -1035,9 +1045,9 @@ void update_widget_recursive(cJSON *w) {
 
 ## 12. Real-World Example: Smart Home (LVGL 9.0)
 
-**File:** `project/examples/Smart Home (LVGL 9.x)/Smart Home (LVGL 9.x).eez-project`
-**Size:** 1.8 MB JSON
-**Target:** LVGL 9.0, 800×480 display
+**File:** `project/examples/Smart Home (LVGL 9.x)/Smart Home (LVGL 9.x).eez-project`  
+**Size:** 1.8 MB JSON  
+**Target:** LVGL 9.0, 800×480 display  
 **Contents:** 3 pages, 6 fonts (2 typefaces × multiple sizes), 36 bitmaps (all ARGB8888), 2 named styles, 2 widget groups, 1 theme, 4 global variables, 0 actions
 
 ### 12.1 Project Settings (Actual)
@@ -1362,6 +1372,7 @@ if (bmp->lvglBinaryOutputFormat == 6)  // RGB565
 
 // 5. Register image for use in styles/widgets
 register_image(bmp->name, img);
+
 
 // Font loading (raw base64 → LVGL binary font)
 const char *font_b64 = cJSON_GetObjectItem(font, "lvglBinFile")->valuestring;

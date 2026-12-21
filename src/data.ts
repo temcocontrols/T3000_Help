@@ -7,7 +7,7 @@
 
 import type { BodyFile, Catalog, SearchIndex, SearchRecord, Project, Section, Version, PageEntry } from './model';
 
-/** `/`, `/temco-learn/`, `/learn/` — the prefix this build was compiled for, always with a trailing slash. */
+/** `/`, `/T3000_Help/`, `/learn/` — the prefix this build was compiled for, always with a trailing slash. */
 export const siteBase = import.meta.env.BASE_URL;
 
 export async function loadCatalog(): Promise<Catalog> {

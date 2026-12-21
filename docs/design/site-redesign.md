@@ -558,7 +558,7 @@ Five changes came out of reading the built site, and they replace what §3 and �
     on purpose" decision in §2 and §8, knowingly:
     - `HashRouter` became `BrowserRouter` with `basename` from `import.meta.env.BASE_URL`;
     - `base: './'` could not survive, because a document at a deep path resolves `./assets/…` against the page rather than
-      the app. The prefix is now baked in per host with `VITE_BASE` (`/` locally, `/temco-learn/` on Pages, `/learn/` for a
+      the app. The prefix is now baked in per host with `VITE_BASE` (`/` locally, `/T3000_Help/` on Pages, `/learn/` for a
       platform mount), and the four `fetch('./…')` calls plus every download link read from `siteBase` in `data.ts`;
     - GitHub Pages has no rewrites, so the build copies `index.html` to `dist/404.html` and Pages answers unknown paths with
       it. Verified against a static server with no fallback: `t3000/1.0/ports`, `t3000/1.0/`, `t3000/`, `documentation`,
