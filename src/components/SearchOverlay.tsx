@@ -9,7 +9,7 @@ import { DismissRegular, SearchRegular } from '@fluentui/react-icons';
 import { loadSearch, search, type Result } from '../data';
 import { Mark } from './Mark';
 
-const RECENT_KEY = 'temco-learn-recent';
+const RECENT_KEY = 't3000-help-recent';
 const RECENT_MAX = 5;
 
 const WHERE: Record<Result['where'], string> = {

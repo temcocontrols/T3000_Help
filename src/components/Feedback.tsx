@@ -5,7 +5,7 @@
 
 import * as React from 'react';
 
-const KEY = 'temco-learn-feedback';
+const KEY = 't3000-help-feedback';
 
 interface Answer {
 	page: string;

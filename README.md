@@ -1,4 +1,4 @@
-# Temco Learn
+# T3000 Help
 
 The documentation site for Temco Controls products.
 

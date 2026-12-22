@@ -9,7 +9,7 @@
 <script>
 	// The reader's own colour scheme wins until they choose: applying it before the bundle avoids a white flash.
 	try {
-		var chosen = localStorage.getItem('temco-learn-theme');
+		var chosen = localStorage.getItem('t3000-help-theme');
 		var dark = chosen === 'dark' || (chosen === null && window.matchMedia('(prefers-color-scheme: dark)').matches);
 		document.documentElement.dataset.theme = dark ? 'dark' : 'light';
 	} catch (error) {

@@ -43,7 +43,7 @@ export const darkTheme = seeded(webDarkTheme);
 
 export type Scheme = 'light' | 'dark';
 
-const KEY = 'temco-learn-theme';
+const KEY = 't3000-help-theme';
 
 /** The scheme the document is already wearing: `index.html` sets it before the bundle so there is no white flash. */
 export function currentScheme(): Scheme {

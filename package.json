@@ -1,8 +1,8 @@
 {
-  "name": "temco-learn",
+  "name": "t3000-help",
   "version": "0.1.10",
   "private": true,
-  "description": "The Temco Learn documentation site: six sections, every project, every version.",
+  "description": "The T3000 Help documentation site: six sections, every project, every version.",
   "type": "module",
   "scripts": {
     "client-dev": "vite",

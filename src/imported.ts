@@ -3,7 +3,7 @@
 // A build page is a document of its own: a complete HTML file with its own stylesheet, its own sidebar and its own pager.
 // Put in an iframe it becomes a window inside the page — a second scroll bar, a height that has to be measured and
 // guessed at, and a page that is not really part of this site. So it is read here instead and handed over as what it
-// is: an article. The furniture a reader of Temco Learn already has is taken out, every picture is asked for by its
+// is: an article. The furniture a reader of T3000 Help already has is taken out, every picture is asked for by its
 // absolute address, and every link to another page of the same build becomes a route of this app — so a click stays
 // inside the site, with the rail, the pager and the contents column all still working.
 
